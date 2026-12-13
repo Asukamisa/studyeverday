@@ -1,5 +1,6 @@
 #include <iostream>
 #include <cstdlib>
+#include <algorithm>
 
 using namespace std;
 
@@ -9,25 +10,27 @@ int cmp(const void* a, const void* b)
 }
 
 int main(){
-    int N , X;
+    int N, X;
     cin >> N >> X;
     int *A = new int[N];
-    for(int i = 0 ; i < N ; i++)
+    for(int i = 0; i < N; i++)
         cin >> A[i];
-    qsort(A , N , sizeof(int) , cmp);
-    int ans = 0; 
+    qsort(A, N, sizeof(int), cmp);
+
+    long long ans = 0;
     int l = 0;
-    for(int r = 0 ; r < N ; r++){
+    for(int r = 0; r < N; r++){
         if(A[r] == A[l])
             continue;
-        else{
-            if(X > r-l){
-                int temp = (r-l)*A[l];
-                ans = ans > temp ? ans : temp;
-            }
-            l = r;
-        }
+        long long take = min(X, r - l);
+        long long temp = take * A[l];
+        ans = ans > temp ? ans : temp;
+        l = r;
     }
+    long long take = min(X, N - l);
+    long long temp = take * A[l];
+    ans = ans > temp ? ans : temp;
+
     cout << ans;
     return 0;
 }
