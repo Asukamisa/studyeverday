@@ -10,7 +10,9 @@ int main(){
     int cnt[26] ={0};
     int n = s.size();
     for(int i = 0 ; i < n ; i++){
-        cnt[tolower(s[i]) - 'a']++;
+       if(s[i] >= 'A' && s[i] <= 'Z' ||s[i] >= 'a' && s[i] <= 'z'){
+            cnt[tolower(s[i]) - 'a']++;
+}
     }
     for(int i = 0 ; i < 26 ; i++){
         if(cnt[i]){
