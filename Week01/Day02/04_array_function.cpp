@@ -11,6 +11,7 @@ int main(){
         cin >> arr[i];
     }
     cout << sumArray(arr,n) << endl;
+    delete [] arr;
     return 0;
 }
 
