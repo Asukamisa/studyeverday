@@ -84,9 +84,17 @@ gcc -g -std=gnu11 *.c -o main.exe
 
 ## 仓库约定
 
-- 只提交源码、头文件与题目资料；`*.exe`、`*.o` 等编译产物和 `.vscode/` 等本机配置已由 `.gitignore` 忽略。
-- 提交信息使用前缀规范：`feat`、`fix`、`docs`、`chore`、`refactor`、`style`、`test`，可带范围，例如：
-  - `feat(data_structure): 新增二叉树层序遍历`
-  - `fix(实验9): 修正图遍历索引越界`
-  - `docs: 更新 README 目录结构`
-- 目录与文件名尽量表达用途，避免 `test1`、`1` 这类无法区分的命名。
+前缀	含义
+feat	新增功能或内容
+fix	修复问题
+docs	文档改动
+refactor	重构，不改变功能
+test	测试相关
+chore	杂项，如忽略规则、配置
+style	格式调整
+
+例子：
+feat(data_structure): 实现二叉树的层序遍历
+fix(实验9): 修正图遍历索引越界
+docs: 更新 README 目录结构
+chore: 补充 .gitignore 忽略规则
