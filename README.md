@@ -82,6 +82,12 @@ gcc -g -std=gnu11 *.c -o main.exe
 .\main.exe
 ```
 
+清理编译产物：在 VS Code 里运行任务 `clean: 删除所有 .exe`（脚本是仓库根目录的 `clean.ps1`，属本机配置，未入库）。也可以在仓库根目录执行：
+
+```powershell
+.\clean.ps1
+```
+
 ## 仓库约定
 
 前缀	含义
