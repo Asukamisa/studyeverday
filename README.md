@@ -85,16 +85,16 @@ gcc -g -std=gnu11 *.c -o main.exe
 ## 仓库约定
 
 前缀	含义
-feat	新增功能或内容
-fix	修复问题
-docs	文档改动
-refactor	重构，不改变功能
-test	测试相关
-chore	杂项，如忽略规则、配置
-style	格式调整
+- `feat/`	新增功能或内容
+- `fix/`	修复问题
+- `docs/`	文档改动
+- `refactor/`	重构，不改变功能
+- `test/`	测试相关
+- `chore/`	杂项，如忽略规则、配置
+- `style/`	格式调整
 
 例子：
-feat(data_structure): 实现二叉树的层序遍历
-fix(实验9): 修正图遍历索引越界
-docs: 更新 README 目录结构
-chore: 补充 .gitignore 忽略规则
+ - `feat(data_structure)/`: 实现二叉树的层序遍历
+ - `fix(实验9)/`: 修正图遍历索引越界
+ - `docs/`: 更新 README 目录结构
+ - `chore/`: 补充 .gitignore 忽略规则
